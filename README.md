@@ -1,15 +1,12 @@
-# Python 上下文管理器
+# Python context-manager
 
 ## 启动
 
 ```bash
-python context_manager.py
+python python-context-manager-demo/*.py
 ```
 
-## with 语句
+## 教程
 
-```python
-with open("file.txt") as f:
-    content = f.read()
-# 自动关闭
-```
+Python context-manager 示例。
+
